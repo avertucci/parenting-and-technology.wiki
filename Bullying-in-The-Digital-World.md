@@ -11,21 +11,6 @@ showing nearly 75% of school-age children (Juvonen & Gross,
 2008; Katzer, Fetchenhauer, & Belschak, 2009) experiencing this
 form of aggression at least once in the last year.
 
-asdfasdf
-
-As noted earlier, most researchers agree that cyberbullying
-involves the use of electronic communication technologies to bully
-others. However, as will be seen, assessments of the prevalence of
-cyberbullying have proven difficult because there is a lack of
-consensus regarding the more specific parameters by which cyberbullying
-should be defined (Olweus, 2013; P. K. Smith, del
-Barrio, & Tokunaga, 2012; Ybarra, Boyd, Korchmaros, & Oppenheim,
-2012). Table 1 presents an expansive although not exhaustive
-list of research in the field and reports on both the assessment
-methods and prevalence rates of cyberbullying across varying
-samples.2 As noted in the table, although there are commonalities
-across operational definitions, they differ in terms of specificity
-versus generality. Whereas some simply define cyberbullying as
-bullying that occurs via the Internet or mobile phones, others are
-more specific in terms of the taxonomy of technology, with clear
-implications for measurement, as discussed later
+Most researchers are able to agree that cyberbullying involves the use of electronic communication technologies to bully
+others. However, cyber bullying is a complete focus and study and it is seen that assessments of the prevalence of
+cyberbullying have proven difficult. Although there are commonalities across educational definitions, they differ in terms of specificity versus generality. Some simply define cyberbullying as bullying that occurs via the Internet or mobile phones, others are more specific in terms of the technology. While there are many forms of this, the awareness must be generalized and understood. 
