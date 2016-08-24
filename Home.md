@@ -2,6 +2,6 @@ Technology and parenting nowadays is something that really has become symbiotic 
 
 What I want to focus on here is the legal and ethical issues facing parents of young kids and teens associated with information technology by identifying four (4) key areas of focus to bring awareness too.
 * Privacy
-* Bullying
+* [Bullying](https://github.com/avertucci/parenting-and-technology/wiki/Bullying-in-The-Digital-World)
 * Pornography
 * Surveillance
