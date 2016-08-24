@@ -1,1 +1,1 @@
-Welcome to the parenting-and-technology wiki!
+Technology and parenting nowadays is something that really has become symbiotic in a sense that we are not growing up playing in the streets and listening to the radio but rather texting, video chatting, and 'surfing' the world wide web.
