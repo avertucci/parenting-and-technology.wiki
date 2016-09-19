@@ -4,4 +4,4 @@ What I want to focus on here is the legal and ethical issues facing parents of y
 * [Privacy](https://github.com/avertucci/parenting-and-technology/wiki/Privacy-for-Information-Age-Parents)
 * [Bullying](https://github.com/avertucci/parenting-and-technology/wiki/Bullying-in-The-Digital-World)
 * [Pornography](https://github.com/avertucci/parenting-and-technology/wiki/Pornography-and-The-Digital-Parent)
-* Surveillance
+* [Surveillance](https://github.com/avertucci/parenting-and-technology/wiki/Surveillance-for-New-Age-Parents)
